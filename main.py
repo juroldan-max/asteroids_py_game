@@ -44,7 +44,7 @@ def main():
            for shot in shots:
               if asteroid.radius + shot.radius >= asteroid.position.distance_to(shot.position):
                   log_event('asteroid_shot')
-                  asteroid.kill()
+                  asteroid.split()
                   shot.kill()
 
         for sprite in drawable:
